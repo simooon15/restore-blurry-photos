@@ -1,0 +1,4 @@
+interface:
+  display_name: "清晰照片局部修复"
+  short_description: "自动用完整人物补丁修复失焦、动态模糊和相机抖动照片"
+  default_prompt: "使用 $restore-blurry-photos 自动修复上传照片中的模糊主题人物，并保留原图尺寸、身份和背景。"
